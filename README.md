@@ -6,6 +6,9 @@
 
 
 A browser based tracker for students to log pocket money received and money spent, see where it goes, and save towards a goal by a target date.
+<p align="center">
+  <img src="./public/dashboard.png" alt="Image loading..." width="600" height="600">
+</p>
 
 - No login or sign up. Open the link and use it.
 - All data is saved in your browser (`localStorage`). Nothing is sent to a server. 
@@ -15,14 +18,30 @@ A browser based tracker for students to log pocket money received and money spen
 ## Features
 
 1. **Add an entry**: date, money in/out, category, amount (₹) and an optional note. Blank fields, zero/negative amounts, impossible dates and future dates are rejected.
+<p align="center">
+  <img src="./public/money-entry.png" alt="Image loading..." width="600" height="600">
+</p>
+
 2. **Saved history**: newest first, kept after refresh.
-3. **Edit and delete**: totals, chart, goal progress and alerts update immediately.
+<p align="center">
+  <img src="./public/history.png" alt="Image loading..." width="600" height="600">
+</p>
+
+3. **Edit and delete**: totals, chart, goal progress and alerts update immediately.|
+
 4. **Filter and search**: by category, date range and text.
 5. **Goal and dashboard**: received, spent, balance, spent in the last 7 days, a category donut chart, and a goal progress bar.
+<p align="center">
+  <img src="./public/goals.png" alt="Image loading..." width="600" height="600">
+</p>
+
 6. **Smart alerts**: daily amount needed to reach the goal, biggest spending category share, inactivity, week-on-week spending change, overspending.
 7. **Monthly spending budget:** set a limit; see what's left, a safe daily amount, and get a warning at 80% and when over.
 8. **No-spend streak:** consecutive days with no money out, counted from your first entry, plus your best streak.
 9. **Savings milestones and badges:** 25/50/75/100% of your goal, plus a few badges (first entry, 7 logged days, 3- and 7-day streaks, goal reached).
+<p align="center">
+  <img src="./public/rewards.png" alt="Image loading..." >
+</p>
 
 
 ### Note: "This week" means the last 7 days including today.
